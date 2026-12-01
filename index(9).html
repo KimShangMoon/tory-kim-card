@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#073a54">
+  <meta name="description" content="김상문 / Shangmoon Kim (Tory Kim) · K-water연구원 경영연구소 · Principal Researcher · Digital Business Card">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="김상문 · Shangmoon Kim | Digital Business Card">
+  <meta property="og:description" content="K-water Research Institute · Contact & Messenger">
+  <title>김상문 | Shangmoon Kim · Digital Business Card</title>
+  <style>
+    :root { color-scheme:light; --navy:#0a354c; --ink:#193849; --muted:#557181; --line:#dce7eb; --bg:#f2f7f8; --aqua:#00a7a0; }
+    *{box-sizing:border-box} body{margin:0; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif; color:var(--ink); background:linear-gradient(155deg,#dbeef0,#f5f8f8 42%,#e3eff2); min-height:100vh}
+    .shell{max-width:530px;margin:0 auto;padding:24px 16px 48px}
+    .panel{background:#fff;border:1px solid #dbe7e9; box-shadow:0 18px 56px rgba(16,67,83,.13);border-radius:27px;overflow:hidden}
+    .hero{background:linear-gradient(125deg,#06334a,#0b5768 77%,#127681);color:#fff;padding:27px 25px 31px;position:relative}
+    .hero:after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;top:-60px;right:-70px;border:32px solid rgba(255,255,255,.08)}
+    .toprow{display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:1}
+    .mark{font-size:13px;letter-spacing:.06em;font-weight:760}.lang{display:flex;gap:4px;background:rgba(255,255,255,.16);padding:4px;border-radius:12px}
+    .lang button{color:#fff;background:transparent;border:0;border-radius:9px;padding:7px 12px;font-weight:700;cursor:pointer}.lang button[aria-pressed=true]{color:#073a54;background:#fff}
+    .avatar{margin-top:32px;width:66px;height:66px;display:grid;place-items:center;border-radius:19px;background:#eff9f9;color:#0b5967;font-size:12px;font-weight:780;white-space:nowrap}
+    .name{font-size:31px;letter-spacing:-.045em;margin:16px 0 4px;font-weight:800}.alt{font-size:17px;color:#c2e3e5;margin:0 0 17px}.org{font-size:15px;font-weight:730;line-height:1.55;margin:0}.role{font-size:14px;color:#d2e9eb;margin:5px 0 0}
+    .body{padding:22px 21px 24px}.tag{font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:780;color:#6e8793;margin:4px 0 13px}
+    .main-action{display:flex;justify-content:center;align-items:center;gap:9px;text-decoration:none;color:#fff;background:#087f83;border-radius:13px;padding:15px;margin-bottom:23px;font-weight:780;box-shadow:0 6px 13px #087f8321}
+    .rowlink{border:1px solid var(--line);padding:13px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:14px;margin-bottom:10px;text-decoration:none;color:var(--ink)}
+    .rowlink .over{font-size:12px;color:#6b8591;margin-bottom:5px}.rowlink .detail{font-size:15px;font-weight:720;overflow-wrap:anywhere}.rowlink .arr{font-size:20px;color:#688a97}
+    .messenger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:11px 0 10px}
+    .msg{display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;min-height:83px;border:1px solid var(--line);border-radius:15px;text-decoration:none;color:var(--ink);font-size:13px;font-weight:740; background:#fff}
+    .ball{width:31px;height:31px;display:grid;place-items:center;border-radius:50%;font-weight:800;color:#fff;font-size:16px}
+    .kakao{background:#f9df32;color:#322d22}.whats{background:#1fb861}.tele{background:#2d9dd2}
+    .small{font-size:12px;line-height:1.5;color:var(--muted);margin:7px 0 18px}.inline{border:0;background:transparent;text-decoration:underline;color:#14677a;cursor:pointer;padding:0;font:inherit}
+    .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.secondary{border:1px solid #c6dadf;background:#f6fafb;padding:13px 8px;border-radius:13px;text-align:center;text-decoration:none;color:#125269;font-weight:750;font-size:14px;cursor:pointer}
+    footer{text-align:center;font-size:11px;color:#667e89;line-height:1.6;padding:20px 12px 0}
+    dialog{border:0;border-radius:19px;padding:18px 20px;box-shadow:0 10px 50px #1238;max-width:min(92vw,400px);width:100%;text-align:center}dialog::backdrop{background:#092a38b9}dialog img{width:220px;max-width:92%;image-rendering:auto;border-radius:8px}dialog p{line-height:1.6;font-size:14px;color:#395868}dialog button{margin-top:12px;border:0;background:#0b6578;color:white;font-weight:700;padding:11px 22px;border-radius:10px;cursor:pointer}
+    a:focus-visible,button:focus-visible{outline:3px solid #f0a333;outline-offset:3px}
+    @media(max-width:365px){.hero{padding:21px}.body{padding:17px}.name{font-size:27px}.msg{font-size:12px}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <article class="panel" aria-label="Digital Business Card">
+      <header class="hero">
+        <div class="toprow"><div class="mark">K-water · DIGITAL CONTACT</div><div class="lang" role="group" aria-label="Language"><button type="button" id="kr" aria-pressed="true">한국어</button><button type="button" id="en" aria-pressed="false">EN</button></div></div>
+        <div class="avatar" aria-hidden="true">K-water</div>
+        <h1 class="name" id="name">김상문</h1>
+        <p class="alt" id="alt">Shangmoon Kim · Tory Kim</p>
+        <p class="org" id="org">K-water연구원 경영연구소</p>
+        <p class="role" id="role">책임연구원</p>
+      </header>
+      <section class="body">
+        <a id="save" class="main-action" href="contact_ko.vcf" download="Kim_Sangmoon_Contact_KO.vcf">＋ <span id="saveLabel">연락처에 저장하기</span></a>
+        <p class="tag" id="contactTag">CONTACT</p>
+        <a class="rowlink" href="tel:+821026524589"><div><div class="over" id="phoneLabel">전화</div><div class="detail">+82 10-2652-4589</div></div><div class="arr">↗</div></a>
+        <a class="rowlink" href="mailto:note2905@kwater.or.kr"><div><div class="over" id="workEmailLabel">업무 이메일</div><div class="detail">note2905@kwater.or.kr</div></div><div class="arr">↗</div></a>
+        <a class="rowlink" href="mailto:note2905@gmail.com"><div><div class="over" id="personalEmailLabel">개인 이메일</div><div class="detail">note2905@gmail.com</div></div><div class="arr">↗</div></a>
+        <p class="tag" id="messengerTag" style="margin-top:25px">MESSENGERS</p>
+        <div class="messenger">
+          <a class="msg" href="http://qr.kakao.com/talk/JSrk.xD_4amLP8B17aK9CsHerjs-" target="_blank" rel="noopener noreferrer" aria-label="KakaoTalk"><span class="ball kakao">K</span>KakaoTalk</a>
+          <a class="msg" href="https://wa.me/821026524589" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><span class="ball whats">W</span>WhatsApp</a>
+          <a class="msg" href="https://t.me/+821026524589" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><span class="ball tele">T</span>Telegram</a>
+        </div>
+        <p class="small"><span id="kakaoLabel">카카오톡 ID:</span> <strong>note2905</strong> · <button class="inline" id="showKakao" type="button">친구추가 QR 보기</button><br><span id="messengerNote">메신저 연결은 앱 설치 및 개인정보 설정에 따라 달라질 수 있습니다.</span></p>
+        <div class="actions"><button class="secondary" type="button" id="share">↗ <span id="shareLabel">명함 공유</span></button><button class="secondary" type="button" id="copy">⧉ <span id="copyLabel">주소 복사</span></button></div>
+      </section>
+    </article>
+    <footer id="foot">이 페이지는 개인 연락처 안내용이며 K-water의 공식 홈페이지가 아닙니다.</footer>
+  </main>
+  <dialog id="kakaoDialog" aria-label="KakaoTalk friend QR">
+    <h3 id="dialogTitle">카카오톡 친구추가 QR</h3>
+    <img src="kakao_qr.png" alt="김상문 카카오톡 친구추가 QR 코드" width="220" height="224">
+    <p><span id="dialogText">상대방의 카카오톡에서 QR코드를 스캔하거나 카카오톡 ID를 검색하세요.</span><br><strong>note2905</strong></p>
+    <button type="button" id="closeDialog">닫기</button>
+  </dialog>
+  <script>
+    const labels={
+      ko:{name:'김상문',alt:'Shangmoon Kim · Tory Kim',org:'K-water연구원 경영연구소',role:'책임연구원',saveLabel:'연락처에 저장하기',phoneLabel:'전화',workEmailLabel:'업무 이메일',personalEmailLabel:'개인 이메일',kakaoLabel:'카카오톡 ID:',showKakao:'친구추가 QR 보기',messengerNote:'메신저 연결은 앱 설치 및 개인정보 설정에 따라 달라질 수 있습니다.',shareLabel:'명함 공유',copyLabel:'주소 복사',foot:'이 페이지는 개인 연락처 안내용이며 K-water의 공식 홈페이지가 아닙니다.',dialogTitle:'카카오톡 친구추가 QR',dialogText:'상대방의 카카오톡에서 QR코드를 스캔하거나 카카오톡 ID를 검색하세요.',closeDialog:'닫기',alertCopied:'웹주소가 복사되었습니다.',alertFailed:'이 페이지의 주소를 직접 복사해 주세요.'},
+      en:{name:'Shangmoon Kim',alt:'Tory Kim · 김상문',org:'K-water Research Institute / Business Administration Research Center',role:'Principal Researcher',saveLabel:'Save contact',phoneLabel:'Mobile phone',workEmailLabel:'Work email',personalEmailLabel:'Personal email',kakaoLabel:'KakaoTalk ID:',showKakao:'View add-friend QR',messengerNote:'Messenger links depend on installed apps and privacy settings.',shareLabel:'Share card',copyLabel:'Copy link',foot:'Personal contact page. This is not an official K-water website.',dialogTitle:'KakaoTalk add-friend QR',dialogText:'Scan in KakaoTalk or search for this KakaoTalk ID.',closeDialog:'Close',alertCopied:'Page address copied.',alertFailed:'Please copy the address from your browser.'}
+    };
+    let lang='ko';
+    function setLang(next){
+      lang=next;document.documentElement.lang=next;
+      document.getElementById('kr').setAttribute('aria-pressed',String(next==='ko'));
+      document.getElementById('en').setAttribute('aria-pressed',String(next==='en'));
+      for(const [key,val] of Object.entries(labels[next])){const el=document.getElementById(key);if(el)el.textContent=val}
+      const save=document.getElementById('save');save.href=next==='ko'?'contact_ko.vcf':'contact_en.vcf';save.download=next==='ko'?'Kim_Sangmoon_Contact_KO.vcf':'Shangmoon_Kim_Contact_EN.vcf';
+      try{localStorage.setItem('tory-card-lang',next)}catch(e){}
+    }
+    document.getElementById('kr').addEventListener('click',()=>setLang('ko'));
+    document.getElementById('en').addEventListener('click',()=>setLang('en'));
+    document.getElementById('showKakao').addEventListener('click',()=>document.getElementById('kakaoDialog').showModal());
+    document.getElementById('closeDialog').addEventListener('click',()=>document.getElementById('kakaoDialog').close());
+    document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);alert(labels[lang].alertCopied)}catch(e){alert(labels[lang].alertFailed)}});
+    document.getElementById('share').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:'Shangmoon Kim · Tory Kim',url:location.href})}catch(e){}}else{try{await navigator.clipboard.writeText(location.href);alert(labels[lang].alertCopied)}catch(e){alert(labels[lang].alertFailed)}}});
+    let initial='ko';try{initial=localStorage.getItem('tory-card-lang')||((navigator.language||'ko').toLowerCase().startsWith('ko')?'ko':'en')}catch(e){}
+    setLang(initial==='en'?'en':'ko');
+  </script>
+</body>
+</html>
